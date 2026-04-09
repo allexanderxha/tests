@@ -1,0 +1,25 @@
+[package]
+name = "asiclinux-server"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "asiclinux-server"
+path = "main.rs"
+
+[dependencies]
+tokio = { workspace = true }
+serde = { workspace = true }
+anyhow = { workspace = true }
+tracing = { workspace = true }
+tracing-subscriber = { workspace = true }
+axum = { workspace = true }
+tower-http = { workspace = true }
+
+# Internal crates
+asic-api.workspace = true
+asic-db.workspace = true
+asic-auth.workspace = true
+asic-security.workspace = true
